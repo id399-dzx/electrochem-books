@@ -53,3 +53,12 @@
 ## 来源与致谢
 
 内容整理自 Bard & Faulkner《Electrochemical Methods: Fundamentals and Applications》与许康（Kang Xu）《Electrolytes, Interfaces and Interphases: Fundamentals and Applications in Batteries》的中文译本。
+
+## 联系作者
+
+这是由 **费思量** 整理维护的 Skill。如果你在使用过程中有问题、建议，或想交流相关知识，欢迎通过小红书联系我。
+
+- **小红书号**：303191645
+- 扫描二维码，在小红书找到我：
+
+![费思量小红书二维码](assets/xiaohongshu-qr.jpg)
